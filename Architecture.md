@@ -15,7 +15,7 @@ RocksDB is a C++ based library that stores keys and values. The keys and values 
 
 Data is stored in the form of a LSM tree. There is support for atomically writing a set of keys into the database, and backward and forward iterations over the keys are supported. RocksDB is built using a "pluggable" architecture, which makes it easy to replace parts of it without impacting the overall architecture of the system.
 
-![Image](https://image.slidesharecdn.com/rocksdbcompaction-161107060747/95/rocksdb-compaction-3-638.jpg?cb=1478498963)
+![Image](https://image.slidesharecdn.com/rocksdbcompaction-161107060747/95/rocksdb-compaction-3-638.jpg?cb=1478498963 =400px)
 
 **Jmeter Architecture**:
 
