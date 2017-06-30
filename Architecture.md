@@ -24,7 +24,6 @@ All load generation tools consist of a “protocol engine” which replicates th
 <p align='center'>
 <img src="http://cdn.guru99.com/images/JMeterApacheSampler.png" width="500">
 </p>
-The protocol engine is synchronous in nature. In simpler words, this means that for any virtual user, the request are synchronous. Thus after firing the first request, the protocol engine waits for the corresponding response before firing the next request. The response of this request is discarded only after the next request is sent and its response is recorded. 
-
+The protocol engine is synchronous in nature. In simpler words, this means that for any virtual user, the request are synchronous. Thus after firing the first request, the protocol engine waits for the corresponding response before firing the next request. The response of this request is discarded only after the next request is sent and its response is recorded.  
 The maximum number of concurrent virtual users which can be simulated (threads) depends on the average memory/CPU specifications for each virtual user These specs, in turn,epend on the complexity of the script being run and the application’s response time.
 
