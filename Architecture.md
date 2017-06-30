@@ -5,4 +5,4 @@ particular application need while being completely shielded from the need to man
 requirements. The server architecture isolates the program user and the Database Administrator from all of the low-level 
 implementation details at the storage level, providing a consistent and easy application model and API.
  
-![Image](https://rockplace.co.kr/rockplace/common/img/img/product_mariadb_img.jpg | width=500px)
+![Image](https://rockplace.co.kr/rockplace/common/img/img/product_mariadb_img.jpg)
