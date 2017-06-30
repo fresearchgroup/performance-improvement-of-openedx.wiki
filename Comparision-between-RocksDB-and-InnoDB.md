@@ -52,9 +52,9 @@ InnoDB adopts "update in place" architecture. Even on updating a single record, 
 * Online DDL is not supported,but fast alter table and drop indexes are supported.  
 * Exchange Partition does not support in MyRocks.  
 * Lack of savepoint support.  
-* **Transportable Tablespace**, **Foreign Key**, **Spatial Index**, and **Fulltext Index** are not   supported.  
-* Statement based binary logging may cause data inconsistency between master and slave because MyRocks does   not support Next-Key Locking.  
-* "*_bin" (e.g. latin1_bin) or binary collation should be used on CHAR/VARCHAR indexed columns. By default,   MyRocks prevents creating indexes with non-binary collations (including latin1).   
+* **Transportable Tablespace**, **Foreign Key**, **Spatial Index**, and **Fulltext Index**   are not supported.  
+* Statement based binary logging may cause data inconsistency between master and slave   because MyRocks does not support Next-Key Locking.  
+* "*_bin" (e.g. latin1_bin) or binary collation should be used on CHAR/VARCHAR indexed   columns. Bydefault, MyRocks prevents creating indexes with non-binary collations (including latin1).   
 * Either **ORDER BY DESC or ASC** is slow. This is because of "Prefix Key Encoding" feature in RocksDB.   
 
 
