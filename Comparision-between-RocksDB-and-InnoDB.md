@@ -33,7 +33,7 @@ InnoDB adopts "update in place" architecture. Even on updating a single record, 
 * **Append only and compaction:** RocksDB uses a smaller number of sequential reads and writes because   access   patterns for writes are maintained in a persistent key-value store based on LSM. RocksDB database   uses   "Append Only" model, thus edits are written to WAL, then periodically merged with SST files. Less   storage   I/O capacity per update is needed since small number of random reads and writes are used, unlike   indexing   structures.    
 <p> </p>
 <p align=center>
-[[Images/WALRocksDB.png | width=250px | height=300px ]]
+[[Images/WALRocksDB.png | width=250px | height=400px ]]
 <p> </p>
 
 * **Prefix key encoding:** RocksDB trims identical prefix bytes when possible, which can save a lot of space.   When using multi-column indexes, very often first few bytes are the identical to previous index entry. Then   RocksDB optimizes space by not storing duplicate prefix byte stream.
