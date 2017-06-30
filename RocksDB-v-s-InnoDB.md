@@ -5,6 +5,7 @@ Example: Let us assume that we create a student-application in which library boo
 **_2. Transactions:_** InnoDB tables support transactions. A transaction allows multiple SQL commands to be treated as a single and reliable unit.  
 Example: Let us consider a banking application in which a transaction consists of sending  money from one account   to another. The transaction would only be committed if both accounts were altered successfully. If anything failed,   the database would be rolled-back to a previous state.  
 **_3. Row-level locking:_** InnoDB uses row-level locking, rather than using a table-level one. On inserting,   updating or deleting a row, only changes to the +Tree index:  B+Tree indexes get fragmented if not inserted   sequentially and fragmentation increases 30~50% additional space.  
-InnoDB compression has a large space overhead. InnoDB compresses per page basis. For example, even though InnoDB   compression could compress data from 16KB to 5KB (68.75% reduction), it actually uses 8KB, so compression  
+InnoDB compression has a large space overhead. InnoDB compresses per page basis. For example, even though InnoDB   compression could compress data from 16KB to 5KB (68.75% reduction), it actually uses 8KB, so compression
 efficiency deteriorates from 68.75% to 50%.
+![Image of SpaceCompressionInnoDB](performance-improvement-of-openedx/Images/SpaceCompressionInnoDB.png)
 
