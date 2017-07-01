@@ -6,7 +6,8 @@
 * [Comparision between InnoDB and RocksDB](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Comparision-between-RocksDB-and-InnoDB)
 
 
-## Getting Started  
+## Getting Started
+* [Installation Instructions](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Software-Installation)  
 * [Database Design](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Database-Design)
 * [Changes to the Configuration Files](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Changes-in-Configuration-Files)  
 
