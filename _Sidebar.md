@@ -1,4 +1,4 @@
-## [Home]
+## Home
 * [Introduction](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Introduction)
 * [Project Overview](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Project-Overview)
 * [Software Overview](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Software-Overview)
