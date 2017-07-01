@@ -1,4 +1,5 @@
 ## [Home](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Introduction)
+* [project Overview](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Project-Overview)
 * [Architechture](https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Architecture) 
 * [Database Design]( https://github.com/fresearchgroup/performance-improvement-of-openedx/wiki/Database-Design)
 
