@@ -5,6 +5,7 @@
 For example GIS features were introduced already in the 5.3 series of MariaDB, which makes storing   coordinates and querying location data easy.   
 * Dynamic column support (MariaDB only) is interesting because it allows for NoSQL type functionality,   and thus one single database interface can provide both SQL and “not only SQL” for diverse software project   needs.  
 * More storage engines and better performance.  
+  
 **By default,the storage engine of MySQL/MariaDB is InnoDB.**
  
 Storage Engines which are also included in the MariaDB Source and binary packages (other than those present   in MySQL) are:    
