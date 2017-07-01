@@ -1,7 +1,7 @@
 ### Software Used  
   
 
-The following softwares have been used to develop, modify and test MariaDB:
+The following software have been used to develop, modify and test MariaDB:
 * MariaDB 
 * RocksDB plugin for MariaDB
 * Mozilla Firefox
@@ -39,8 +39,19 @@ Apache JMeter uses Java platform for the development process.
 * **JMS:** Java Message Service is used by JMeter to exchange messages between clients.  
 * **Java Mail API:** Apache JMeter uses Java mail APIto use mail services through Jmeter.  
 * **AWT/Swings:** Java AWT and Swings has been used in JMeter to generate the user interface.  
-* **Socket Connection:** JMeter uses socket connection packages to implement different protocols. 
+* **Socket Connection:** JMeter uses socket connection packages to implement different protocols.  
+  
+#### Protocols  
+Apache JMeter uses large number of protocols for the virtual users using different web services.  
+* **HTTP: Hypertext Transfer Protocol (HTTP)** is used by the http samplers and http config element in the test plan. 
  
- 
+* **HTTPS: Hypertext Transfer Protocol Secure (HTTPS)** is used by JMeter for secured HTTP requests.  
+* **SMTP:** SMTP samplers in Apache JMeter uses (Simple Mail Transfer Protocol) SMTP protocols for mail services.  
+* **FTP:** FTP (File Transfer Protocol) is used by JMeter for the FTP requests (Samplers and Config element)  
+* **TCP:** JMeter uses TCP (Transmission Control Protocol) for TCP Samplers which used to send TCP packets from client to server.  
+  
+#### MariaDB
+It is the open-source fork world’s most used open source relational database management that runs as a server providing multi-user access to a number of databases.  
 
-
+#### OpenEdX
+The Open edX Platform is a web-based system for creating, delivering and analysing online courses at massive scale.  It is the software that powers edx.org and many other online education sites.There are a handful of major components in the Open edX project.  The primary component is the edx-platform, which contains the learning management and course authoring applications.  Where possible, components communicate using stable, documented APIs.Almost all of the server-side code in the Open edX project is written in Python, with Django as the web application framework.
